@@ -135,10 +135,10 @@ Make sure you have installed:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/my-portfolio.git
+git clone https://github.com/krif014/Portifolio.git
 
 # Navigate into the project
-cd my-portfolio
+cd Portifolio
 
 # Install dependencies
 npm install
